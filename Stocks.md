@@ -14,7 +14,7 @@
 * [[Splits]]
 * [[Logo]]
 * [[Price]]
-* [[Dealyed Quote]]
+* [[Delayed Quote]]
 * [[List]]
 * [[Effective Spread]]
 * [[Volume by Venue]]
