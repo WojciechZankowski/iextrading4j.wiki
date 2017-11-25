@@ -1,6 +1,6 @@
 * [[Quote]]
 * [[Chart]]
-* [Book](#Book_Stocks)
+* [[Book]]
 * [[Open/Close]]
 * [[Previous]]
 * [[Company]]
