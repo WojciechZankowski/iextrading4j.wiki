@@ -1,8 +1,8 @@
 * [[Home]]
 
+How to use it
 ***
 
-* How to use it
   * [[Stocks]]
     * [[Quote]]
     * [[Chart]]
