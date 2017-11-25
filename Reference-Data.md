@@ -1,1 +1,1 @@
-[[Symbols]]
+* [[Symbols]]
