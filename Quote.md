@@ -1,3 +1,5 @@
+# Example
+
 ```java
 final IEXTradingClient iexTradingClient = IEXTradingClient.create();
 final Quote quote = iexTradingClient.executeRequest(new QuoteRequestBuilder()
@@ -5,3 +7,5 @@ final Quote quote = iexTradingClient.executeRequest(new QuoteRequestBuilder()
                 .build());
 System.out.println(quote);
 ```
+
+# Response
