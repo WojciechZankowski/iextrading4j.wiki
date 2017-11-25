@@ -1,4 +1,8 @@
 * [[Home]]
+* [[Getting started]]
 * [[How to use it]]
   * [[Stocks]]
+  * [[Reference Data]]
+  * [[IEX Market Data]]
+  * [[IEX Stats]]
   * [[Markets]]
